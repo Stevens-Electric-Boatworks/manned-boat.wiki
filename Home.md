@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/EmeraldWither/Stevens-Electric-Boatworks/refs/heads/main/_readme_imgs/logo_wiki.png)
+![](https://raw.githubusercontent.com/Stevens-Electric-Boatworks/Manned-Boat/refs/heads/main/_readme_imgs/logo_wiki.png)
 
 Welcome to the Stevens Electric Boatworks Control Systems Documentation. This wiki will try to catalog all of the information required to setup, program, and operate the boat safely. 
 
