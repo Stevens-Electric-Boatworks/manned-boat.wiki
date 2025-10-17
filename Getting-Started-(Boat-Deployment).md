@@ -128,14 +128,45 @@ This will install `rosbridge` so we can run the internal display.
 * Run `$ eboat` (or source the `ros_ws`), so `rosbridge` can pick up the custom interfaces and messages for our topics
 * You should be able to now manually run `ros2 launch rosbridge_server rosbridge_websocket_launch.xml`, but this will automatically be handled by the startup script in the next section
 
-## TODO: Internal Display Setup
+## IN-PROGRESS: Internal Display Setup
+The graphical component of the internal display is run by a React web application (built with Vite) running in a Chromium window in fullscreen kiosk mode (i.e. it cannot be closed or exited by the user). The React application communicates with the ROS systems via `rosbridge`, which simply exposes a WebSocket internally.
 
+Ubuntu Server does not ship with a window manager by default, so we need to install one. It is possible to use any window manager, however for this project we've chosen to use [`i3`](https://github.com/i3/i3). It is a lightweight X window manager with sensible defaults, so it allows us to start a graphical interface without needing an entire desktop environment (like GNOME or KDE), but still allowing us to interact with the system for development and debugging purposes.
+
+> [!NOTE]
+> `i3` is not like most other desktop environments (Windows, macOS, etc.) as it is designed to be usable only with a keyboard. When you start i3, each application you open splits the screen into sections rather than stacking windows. You control i3 primarily with keyboard shortcuts: for example, Mod+Enter (usually the Windows key or Alt) opens a new terminal, Mod+d launches applications through dmenu, Mod+Arrow keys or Mod+h/j/k/l move focus between windows, and Mod+Shift+Arrow moves windows around. You can split windows horizontally or vertically using Mod+v or Mod+h, close them with Mod+Shift+q, and switch between workspaces with Mod+number keys. Configuration is done by editing the plain-text file at `~/.config/i3/config`, where you can customize key bindings, startup programs, colors, and bar behavior.
+
+### Install packages
+
+Run `$ sudo apt install -y chromium-browser i3 x11-xserver-utils xinit lightdm alacritty thunar`.
+
+This includes the following packages:
+
+* `chromium-browser`: The Chromium web browser
+* `i3`: The i3 window manager
+* `x11-xserver-utils`: Allows for changing X server settings, we will use this later
+* `xinit`: To start the X server manually
+* `lightdm`: Display manager that will auto-login and start i3
+* `alacritty`: GPU-powered terminal emulator (optional, but recommended since it is more customizable than xterm)
+* `thunar`: File system browser (optional, but useful)
+
+### Set up server to display 
+
+Run `$ startx` to start i3. The first time you start i3, it will ask if you'd like to generate a configuration file. Press Enter to select yes. It will then ask you to select a modifier key (referred to as Mod). Select between either Alt or Meta (the Windows/Command key). The selection is up to preference, just make sure you remember what you chose. If you want inspiration, I usually choose Alt. 🤷‍♂️
+
+> [!TIP]
+> If you have never used i3 before, now is a good opportunity to take a few minutes to practice. Try opening a Terminal window (Mod + Enter), starting a program like thunar or Chromium from dmenu (Mod + D, and then start typing the name of the program), exiting windows (Mod + Shift + Q).
+
+> [!TIP]
+> (OPTIONAL) By default, i3 does not use Alacritty to start a terminal emulator and uses xterm or urxvt instead. To change this behavior, run `$ sudo update-alternatives --config x-terminal-emulator`. You will then be presented with a list of possible terminal emulators to select from; choose the option for Alacritty.
+
+### Configure startup
 
 # Installing Start Scripts for Launch
 
 These start scripts will run on launch to start running all of the code for testing. 
 
-> [!INFO]
+> [!TIP]
 > **If you want to stop all of the code that is running, run `pkill -f ros`, which will kill anything that is ROS related**
 > This will likely be needed for development on the boat, to stop the automatically started ROS nodes so you can manually run them whenever you desire.
 
