@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/EmeraldWither/Stevens-Electric-Boatworks/refs/heads/main/_readme_imgs/logo_wiki.png)
+![](https://raw.githubusercontent.com/Stevens-Electric-Boatworks/Manned-Boat/refs/heads/main/_readme_imgs/logo_wiki.png)
 
 Welcome to the Stevens Electric Boatworks Control Systems Documentation. This wiki will try to catalog all of the information required to setup, program, and operate the boat safely. 
 
@@ -9,7 +9,12 @@ Welcome to the Stevens Electric Boatworks Control Systems Documentation. This wi
 Visit the pages of this wiki to learn more about the boat, design decisions, and tips for navigating and building the codebase.
 
 Furthermore, visit our website at [stevenseboat.org](https://stevenseboat.org) to learn more about the other aspects of the team.
+## Boat Software Technical Breakdown
 
+![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/overall_system_diagram_v2.png?raw=true)
+![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/ros_system_diagram_v2.png?raw=true)
+
+For an overview of the entire tech stack, visit the [technical breakdown wiki page.](Technical-Breakdown)
 ## Getting Started (Boat Side)
 
 The way to get started is to visit the [Getting Started (Boat Deployment)](Getting-Started-(Boat-Deployment)) page. This guide is meant for deployment of the code onto the boat, preparing start scripts, and having a functional control system. Keep in mind that having a solid understanding of Robot Operating System 2 is **highly encouraged** (see the next paragraph for more details).
