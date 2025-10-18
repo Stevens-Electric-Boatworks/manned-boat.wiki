@@ -159,7 +159,15 @@ Run `$ startx` to start i3. The first time you start i3, it will ask if you'd li
 > [!TIP]
 > (OPTIONAL) By default, i3 does not use Alacritty to start a terminal emulator and uses xterm or urxvt instead. To change this behavior, run `$ sudo update-alternatives --config x-terminal-emulator`. You will then be presented with a list of possible terminal emulators to select from; choose the option for Alacritty.
 
-### Configure startup
+### Post-install configuration
+
+1. Clone and deploy display frontend
+1. Setup autologin
+2. Setup Chromium autostart
+3. Disable screen locking
+
+> [!TIP]
+> After setting up Chromium autostart, Chromium will always start up in full screen mode as soon as the i3 session starts (obviously – we set that up). Note that i3 will allow you to quit it with Mod + Shift + Q, and you can still switch workspaces when Chromium is open. Keep in mind, however, that if you would like to open up another Chromium window, you'll need to kill the kiosk one first.
 
 # Installing Start Scripts for Launch
 
