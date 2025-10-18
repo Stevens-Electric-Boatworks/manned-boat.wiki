@@ -18,7 +18,7 @@ The Raspberry PI software is covered in the next section.
   * The Pi itself is powered by an onboard battery in the compartment, with a UPS hat attached to the Pi
 ## Arduino & ESP32
 
-> [!INFO]
+> [!NOTE]
 > The Raspberry Pi does not have ADC (Analog to Digital Converter) pins, so we have to use an Arduino to be able to measure these data points
 
 * To measure the value of the thermistor, we have to measure the resistance of the sensor, and use the Steinhart-Hart to calculate the temperature. To measure the resistance, we use a voltage divider circuit connected to the `ADC`, `5v`/`3.3v`, `GND` pins on the Arduino's
@@ -53,7 +53,7 @@ Furthermore, all nodes have access to another package called `boat_common_lib` a
 
 ### Nodes
 
-> [!INFO]
+> [!NOTE]
 > While all nodes are technically able to see the data that others publish, we choose not to subscribe to them
 #### `shore_comms`
 * Subscribes to all data from all of the ROS2 nodes, and then publishes it over a websocket connect to the shore server
