@@ -83,8 +83,8 @@ Do not use `apt` to install python packages, as they are usually very out-of-dat
 * We will now clone the GitHub repository
 	* `$ git clone https://github.com/EmeraldWither/Stevens-Electric-Boatworks eboat_src`
 	  
-> [! WARNING]
-		> The start scripts run assuming that the Git repo is contained in `eboat_src`
+> [!WARNING]
+> The start scripts run assuming that the Git repo is contained in `eboat_src`
 
 * We will now try to build the code
 	* Go to `~/eboat_src/ros_ws`

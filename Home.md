@@ -3,8 +3,12 @@
 
 Welcome to the Stevens Electric Boatworks Control Systems Documentation. This wiki will try to catalog all of the information required to setup, program, and operate the boat safely. 
 
+
 > [!TIP]
 > This wiki is a constant work in progress, and may be out of date at times. Please contact someone on the control systems team for the most up-to-date information.
+
+> [!NOTE]
+> If you are a member of the control systems team, please visit the [internal docs](https://github.com/Stevens-Electric-Boatworks/internal-docs/) for further information.
 
 Visit the pages of this wiki to learn more about the boat, design decisions, and tips for navigating and building the codebase.
 
@@ -44,6 +48,10 @@ The software for the shore side can be found at the following links, including b
 * Website: [`Dakdot/eboat-client`](https://github.com/Dakdot/eboat-client)
 * Backend Server: [`Dakdot/eboat-client`](https://github.com/Dakdot/eboat-server)
 
-Documentation is coming soon....
+
+> [!NOTE]
+> Further documentation is coming soon.
+
+
 
 
