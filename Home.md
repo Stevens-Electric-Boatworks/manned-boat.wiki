@@ -17,8 +17,8 @@ Visit the pages of this wiki to learn more about the boat, design decisions, and
 Furthermore, visit our website at [stevenseboat.org](https://stevenseboat.org) to learn more about the other aspects of the team.
 ## Boat Software Technical Breakdown
 
-![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/overall_system_diagram_v2.png?raw=true)
-![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/ros_system_diagram_v2.png?raw=true)
+![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/overall_system_diagram_v3.png?raw=true)
+![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/ros_system_diagram_v3.png?raw=true)
 
 For an overview of the entire tech stack, visit the [technical breakdown wiki page.](Technical-Breakdown)
 ## Getting Started (Boat Side)

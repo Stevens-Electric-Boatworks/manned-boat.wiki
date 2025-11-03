@@ -1,6 +1,6 @@
 # Overall System Design
 
-![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/overall_system_diagram_v2.png?raw=true)
+![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/overall_system_diagram_v3.png?raw=true)
 
 ## Raspberry PI
 The Raspberry PI software is covered in the next section. 
@@ -36,7 +36,7 @@ There are currently plans to migrate away from this motor controller.
 # Raspberry Pi Software Design
 
 
-![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/ros_system_diagram_v2.png?raw=true)
+![](https://github.com/Stevens-Electric-Boatworks/Manned-Boat/blob/main/diagrams/ros_system_diagram_v3.png?raw=true)
 
 ## Robot Operating System 2 (ROS2)
 
