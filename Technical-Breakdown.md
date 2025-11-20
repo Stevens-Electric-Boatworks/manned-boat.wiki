@@ -47,9 +47,9 @@ We picked Robot Operating System 2 (ROS2) for a few reasons:
 	1) Logging, data recording, parameters, lifecycle management, etc.
 4) Prior personal experience with robotics frameworks (WPILib)
 
-For more information on ROS2, check out their [documentation](https://docs.ros.org/en/kilted/index.html). All code written for our nodes is in Python due to better development tooling, as well as packages (`websockets` is a critical one).
+For more information on ROS2, check out their [documentation](https://docs.ros.org/en/kilted/index.html). Most code is currently written in Python, but we are actively moving to C++ for our nodes. Furthermore, we are also implementing unit testing (using `gtest` and `gmock`), and working on including software-in-the-loop testing as well. 
 
-Furthermore, all nodes have access to another package called `boat_common_lib` and `boat_data_interfaces`, which allow us to share code between all the nodes, as well as `alarm_lib`.
+Furthermore, all nodes have access to another package called `boat_common_lib_cpp` and `boat_data_interfaces`, which allow us to share code between all the nodes, including a universal fault library, and serial library for communication with the GPS module and temperature sensors.
 
 ### Nodes
 
