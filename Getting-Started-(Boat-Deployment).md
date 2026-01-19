@@ -80,7 +80,7 @@ Do not use `apt` to install python packages, as they are usually very out-of-dat
 > (OPTIONAL) You should authenticate with GitHub at this point, so you can make commits from the boat. Run `$ sudo apt install gh -y` to install the GitHub CLI, then run `$ gh auth login`, and make sure to authenticate with Git.
 
 * We will now clone the GitHub repository
-	* `$ git clone https://github.com/EmeraldWither/Stevens-Electric-Boatworks eboat_src`
+	* `$ git clone https://github.com/Stevens-Electric-Boatworks/manned-boat.git eboat_src`
 	  
 > [!WARNING]
 > The start scripts run assuming that the Git repo is contained in `eboat_src`
