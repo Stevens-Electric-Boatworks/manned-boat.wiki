@@ -69,7 +69,14 @@ These steps will make it much easier to use the OS, and also help with debugging
 	* Restart your shell session
 * We will now install some dependencies that are needed
 	* Run `$ pip install --break-system-packages websockets canopen` (needed for Shore and Motor)
-		* Since the default apt packages are usually outdated, we will use pip to install them since these are usually more up to date
+		* Since the default apt packages are usually outdated, we will use `pip` to install them 
+
+> [!NOTE]
+> C++ code has been merged into the `main` branch, so the next step is now necessary.
+
+* To build C++ modules, do the following:
+	* Run `$ git submodule update --init --recursive` to initialize and download dependencies
+	* Run `$ sudo apt install nlohmann-json3-dev` to install the C++ JSON library
 
 > [!WARNING]
 Do not use `apt` to install python packages, as they are usually very out-of-date
