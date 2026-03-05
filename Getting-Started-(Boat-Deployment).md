@@ -26,6 +26,7 @@ You should also download a flashing utility, such as [`BalenaEtcher`](https://et
 
 
 ### Ubuntu Configuration
+https://github.com/ros2/ros2/issues/1621#issuecomment-3716728427
 
 The following instructions is the recommended setup for the Raspberry Pi, to match the convention used in this guide, and in the codebase (including startscripts.). 
 
