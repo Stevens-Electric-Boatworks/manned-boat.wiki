@@ -69,7 +69,7 @@ These steps will make it much easier to use the OS, and also help with debugging
 			* It is also recommended to add the command to the bottom of your `.bashrc`, so it runs on every shell session
 	* Restart your shell session
 * We will now install some dependencies that are needed
-	* Run `$ pip install --break-system-packages websockets canopen` (needed for Shore and Motor)
+	* Run `$ pip install --break-system-packages websockets canopen pyserial pynmea` (needed for Shore, Motor, Serial, and Motion)
 		* Since the default apt packages are usually outdated, we will use `pip` to install them 
 
 > [!NOTE]
