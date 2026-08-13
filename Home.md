@@ -1,6 +1,10 @@
 
 ![](https://raw.githubusercontent.com/Stevens-Electric-Boatworks/Manned-Boat/refs/heads/main/_readme_imgs/logo_wiki.png)
 
+> [!WARNING]
+> This documenation is currently no longer being maintained. We are now moving to our permanent location at [docs.stevenseboat.org](https://docs.stevenseboat.org). 
+
+
 Welcome to the Stevens Electric Boatworks Control Systems Documentation. This wiki will try to catalog all of the information required to setup, program, and operate the boat safely. 
 
 Do you have log data files (ROS Bag files) from the Boat and want to extract only specific data into a `.csv`? Look at the [`data_extractor_scripts`](https://github.com/Stevens-Electric-Boatworks/manned-boat/tree/main/data_extractor_scripts) directory of this project.
